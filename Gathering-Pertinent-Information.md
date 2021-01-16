@@ -20,14 +20,12 @@
 ## components required for building rangoli robot
 
 
-|SL NO| components of parts |
-|----|-----|
-|1|Arudino mega 2560|
-|2|IR sensor|
-|3|dc motor|
-|4|2 channel relay module |
-|5|bluetooth HC-05|
-|6|potentiometer|
-|7|breadboard|
-|8|robot mount|
-|9|wheels|
+|SL NO| components of parts |image|
+|----|-----|-----|
+|1|Arudino mega 2560|![image](https://images-na.ssl-images-amazon.com/images/I/51fCxRdhfFL.jpg)|
+|2|IR sensor|![image](https://images-na.ssl-images-amazon.com/images/I/41qR9Tsh2JL.jpg)||3|dc motor|
+|4|2 channel relay module |![image](https://media.rs-online.com/t_large/F2389721-01.jpg)|
+|5|bluetooth HC-05|![image](https://i1.wp.com/www.circuituncle.com/wp-content/uploads/2019/08/Bluetooth_hc05.png?fit=640%2C480&ssl=1)|
+|6|potentiometer|![image](https://upload.wikimedia.org/wikipedia/commons/b/b5/Potentiometer.jpg)|
+|7|breadboard|![image](https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/400_points_breadboard.jpg/1200px-400_points_breadboard.jpg)|
+|8| caster wheels|![image](https://3.imimg.com/data3/QF/VB/MY-4017279/pu-caster-wheel-500x500.jpg)|
