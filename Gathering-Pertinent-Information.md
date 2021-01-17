@@ -30,4 +30,9 @@
 |7|breadboard|![image](https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/400_points_breadboard.jpg/1200px-400_points_breadboard.jpg)|
 |8| caster wheels|![image](https://3.imimg.com/data3/QF/VB/MY-4017279/pu-caster-wheel-500x500.jpg)|
 
+## Reference
+
+1. youtube:-[video of rangoli robot](https://www.youtube.com/watch?v=jtjHtS3lrxo)
+1. google :-[information regarding rangoli bot ](https://www.researchgate.net/publication/286451406_Smart_Structure_for_Automated_Rangoli)
+1. youtube:- [using arduino for drawing ](https://youtu.be/txdDOE6iW2o)
 
