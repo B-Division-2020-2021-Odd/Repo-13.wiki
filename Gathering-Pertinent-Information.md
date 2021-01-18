@@ -2,8 +2,7 @@
  
 ## Need statement
 
-### To reduce the time and effort during festivals ,functions and events there is a need for a bot that can design 
-### beautiful rangoli patterns for decorative purpose
+### To reduce the time and effort during festivals ,functions and events there is a need for a bot that can design beautiful rangoli patterns for decorative purpose
 
 ## Introduction
 
