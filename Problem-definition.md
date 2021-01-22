@@ -16,7 +16,7 @@
 |7|Duration to make it |3-4 months|constraint|
 |8|How much machine can cost | under 4000 rupees|constraint| 
 |9|Capacity of rangoli filling bottle|500 grams| constraint|
-|10|maximum time required for rangoli to get over |atmost 8 min|constraint|
+|10|maximum time required for rangoli to get over |atmost 6 min|constraint|
 
 
 #  Basic survey and observation   
