@@ -7,15 +7,15 @@
 
 |Sl.No|questions|answer|objective\function\constraint|
 |-----|---------|------|---------------------|
-|1|should the machine be automatic|semi-automatic|objective|
-|2|should it design many designs|minimum three patterns|constraint|
-|3|should it design in multicolour|one varient colour|constraint|
-|4|what should be the weight of the machine|easy to carry|objective|
-|5|should it give any alert message |at 100 grams|constraint|
-|6|what other features are expected| indication after process completion|function|
-|7|duration to make it |3-4 months|constraint|
-|8|how much machine can cost | under 4000 rupees|constraint| 
-|9|capacity of rangoli filling bottle|500 grams| constraint|
+|1|Should the machine be automatic|semi-automatic|objective|
+|2|Should it design many designs|minimum three patterns|constraint|
+|3|Should it design in multicolour|one varient colour|constraint|
+|4|What should be the weight of the machine|easy to carry|objective|
+|5|Should it give any alert message |at 100 grams|constraint|
+|6|What other features are expected| indication after process completion|function|
+|7|Duration to make it |3-4 months|constraint|
+|8|How much machine can cost | under 4000 rupees|constraint| 
+|9|Capacity of rangoli filling bottle|500 grams| constraint|
 |10|maximum time required for rangoli to get over |atmost 8 min|constraint|
 
 
@@ -23,42 +23,42 @@
 
   |Sl.No|observation from survey|requirements|
   |-----|---------------------|---------|  
-  |1|weight of the machine| portable|   
-  |2|cost of the machine |under 4000 rupees|  
-  |3|material to be used|eco-friendly|
-  |4|time required to complete one rangoli| atmost 6 min|
+  |1|Weight of the machine| portable|   
+  |2|Cost of the machine |under 4000 rupees|  
+  |3|Material to be used|eco-friendly|
+  |4|Time required to complete one rangoli| atmost 6 min|
 
  # Identify client's objectives
 
-## Step 1:- prepare a list of design objectives
+## Step 1:- Prepare a list of design objectives
 
 |Sl.No|objectives|
 |-----|----------|
-|1| machine should  be semi automatic|
-|2| machine should be portable to use|
+|1| Machine should  be semi automatic|
+|2| Machine should be portable to use|
 
  
-### problem definition version 1.1
+### Problem definition version 1.1
  
 Design a semi automatic rangoli bot which is easy to carry anywhere.
  
   #  Identify constraints
  
-## Step 1:- prepare a list of constraints
+## Step 1:- Prepare a list of constraints
 
 |Sl.No|constraints|
 |----|-----------|
-|1|machine should design minimum three patterns|
-|2|machine should design in one colour|
-|3|machine should give an indication at 100 grams|
-|4|machine should have a capacity of 500 grams|
-|5| machine should be of 4000 rupees|
+|1|Machine should design minimum three patterns|
+|2|Machine should design in one colour|
+|3|Machine should give an indication at 100 grams|
+|4|Machine should have a capacity of 500 grams|
+|5|Machine should be of 4000 rupees|
 
 ###  Problem definition version 1.2
 
- Design a semi automatic rangoli bot which is easy to carry anywhere. It should design minimum three 
- patterns ,should design in one colour varient,should a capacity of 500grams ,should indicate at 100 grams 
- and cost should not exceed more than 4000 rupees
+ Design a semi automatic rangoli bot which is easy to carry anywhere. It should design minimum around three 
+ patterns ,should design in one colour varient,should a capacity of 500grams, should indicate at 100 grams 
+ and cost should not exceed more than 4000 rupees.
                                                   
 # Establish functions  
 
@@ -69,6 +69,6 @@ Design a semi automatic rangoli bot which is easy to carry anywhere.
                                                  
 ### problem definition version 1.3
 
-Design a semi automatic rangoli bot which is easy to carry anywhere. It should design minimum three 
+Design a semi automatic rangoli bot which is easy to carry anywhere. It should design minimum around three 
  patterns ,should design in one colour varient,should a capacity of 500grams ,should indicate at 100 grams 
  and cost should not exceed more than 4000 rupees. Machine should indicate after completion process and should be able to indicate rangoli level.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               
