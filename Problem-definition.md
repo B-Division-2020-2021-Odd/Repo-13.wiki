@@ -26,7 +26,7 @@
   |1|weight of the machine| portable|   
   |2|cost of the machine |under 4000 rupees|  
   |3|material to be used|eco-friendly|
-  |4|time required to complete one rangoli| atmost 8 min|
+  |4|time required to complete one rangoli| atmost 6 min|
 
  # Identify client's objectives
 
