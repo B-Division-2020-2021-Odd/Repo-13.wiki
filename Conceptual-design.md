@@ -1,4 +1,4 @@
-# Establishing function
+# 2.1 Establishing function
 
 |SL.NO|FUNCTIONS|
 |------|-------|
@@ -10,6 +10,9 @@
 |6|synchronization of movement between all four wheels|
 |7|indication of completing the rangoli|
 
-# Function Tree
+# 2.2 Function Tree
 ![Image](https://user-images.githubusercontent.com/77238771/106003999-c3da5400-60d8-11eb-9ac1-84816691f5cf.png)
+
+# 2.2 Function Clustering
+
 
