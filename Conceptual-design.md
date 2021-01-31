@@ -23,3 +23,9 @@
 
 # 2.4 Establishing Means-Morphological Chart
 
+|SL.NO|Functions|Mean1|Mean2|Mean3|Mean4|
+|-----|---------|-----|----|------|-----|
+|1|sensors| ![](https://4.imimg.com/data4/MS/ME/MY-7432525/ir-sensor-250x250.jpg)infrared sensors| colour sensor![](https://5.imimg.com/data5/OB/TN/MY-4234200/colour-sensors-500x500.png)|
+|2|rangoli dispenser|![](https://4.imimg.com/data4/FO/RQ/MY-27995026/rangoli-pen-250x250.jpg)|![](https://img2.exportersindia.com/product_images/bc-full/dir_10/281025/rangoli-pen-with-5-holes-586817.jpg)|![](https://images-na.ssl-images-amazon.com/images/I/71MSeP6zRjL._SY450_.jpg)|
+|3|rangoli wheel movement|![](https://qph.fs.quoracdn.net/main-qimg-66d641ecf33d4c58279edde743954a37.webp)|![](https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Friction_motor.jpg/220px-Friction_motor.jpg)|
+|4|Indicator|![](https://5.imimg.com/data5/FA/QQ/VB/SELLER-34678630/big-buzzer-with-small-enclosed-piezo-electronic-buzzer-alarm-95db-500x500.jpg)|![](https://www.newmodellersshop.co.uk/images/LED's-all-colours.jpg)|![](https://sc01.alicdn.com/kf/HTB1tPjXkXOWBuNjy0Fiq6xFxVXa1.jpg_350x350.jpg)|![](https://cdn.sparkfun.com//assets/parts/7/8/9/1/11708_11122Action.jpg)|
