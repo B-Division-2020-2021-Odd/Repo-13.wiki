@@ -15,3 +15,5 @@
 |12|Rangoli pen|||1|| 
 |13|Battery||5v battery|1||
 |14|Battery||12v|battery|1||
+|15|on/off button|||1||
+|16|Base|arcylic sheet||1.5 feet*1.5 feet|1||
