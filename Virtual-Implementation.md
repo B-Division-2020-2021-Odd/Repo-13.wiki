@@ -14,4 +14,4 @@
 |11|Servo motor|||1||
 |12|Rangoli pen|||1|| 
 |13|Battery||5v battery|1||
-|14|Bttery||12v|battery|1||
+|14|Battery||12v|battery|1||
