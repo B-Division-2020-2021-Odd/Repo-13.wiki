@@ -1,4 +1,4 @@
-#  Mass of the  Components
+* #  Mass of the  Components
 
 |Sl no |component name|Mass|
 |-------|---------------|-----|
@@ -13,23 +13,24 @@
 
 ## Motor sizing
 
-F= Fa + mg (sin∅+ucos∅) where u=0.4
-T =(F*D/2n) where n =0.9
+* F= Fa + mg (sin∅+ucos∅) where u=0.4
+* T =(F*D/2n) where n =0.9
 
 ### After calculation we need one dc motor of 15 rpm
    
 
-F=m.g
-T=F*r*1.5
+* F=m.g
+* T=F*r*1.5
 
 ### After calculation  we  need two dc motor of 10 rpm
 
-F=u*w
-T=F*r*FOS
+* F=u*w
+
+ *  T=F*r*FOS
 
 |Stall torque|operating voltage |Stall current|
 |------------|--------------------|-----------|
-|1.2Kg-cm|3-7.2v|650ma|
+|1.2Kg-cm|3V-7.2V|650ma|
 
 
 # Battery sizing
