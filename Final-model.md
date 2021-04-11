@@ -8,3 +8,4 @@
 ![](https://user-images.githubusercontent.com/77090783/114291137-9f203680-9aa2-11eb-9a69-9f67cb2f37fe.PNG)
 
 # Image of the Model
+![](https://user-images.githubusercontent.com/77090783/114296058-b8d37500-9ac6-11eb-8ea8-918b147547ab.jpg)
